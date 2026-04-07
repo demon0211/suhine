@@ -1,0 +1,21 @@
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Models & Large Files
+backend/yolov8n.pt
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
